@@ -1,4 +1,4 @@
-# Swastik Chauhan: The Digital Visionary Portfolio 🚀[🔗](https://swastik645.github.io/SwastikChauhan/)
+# [Swastik Chauhan: The Digital Visionary Portfolio 🚀](https://swastik645.github.io/SwastikChauhan/)
 
 An interactive, high-performance professional portfolio showcasing the multidisciplinary intersection of software engineering, graphic design, and 3D modeling. This repository contains the source code for Swastik Chauhan's personal landing page and creative work hub.
 
